@@ -1,25 +1,22 @@
-# Network Fundamentals
+# Fundamentos de Redes para Cibersegurança
 
-This repository contains my studies in networking fundamentals focused on cybersecurity.
+Anotações e práticas sobre os conceitos de redes necessários para segurança da informação.
 
-## Topics Covered
+## Conteúdo
+1. Modelo OSI e TCP/IP
+2. Endereçamento IPv4 e sub-redes
+3. DNS
+4. DHCP
+5. Próximos: HTTP/HTTPS, portas e ARP
 
-- OSI Model
-- TCP/IP
-- IP Addressing
-- DNS (Domain Name System)
-- DHCP (Dynamic Host Configuration Protocol)
-- Ports and Protocols
+## Práticas
+- `ping` e `traceroute` para testar conectividade
+- `nslookup` para consultar DNS
+- `ip a` (Linux) ou `ipconfig` (Windows) para ver as interfaces de rede
 
-## Objective
+## Por que isso importa para segurança
+(Escreva 2 ou 3 frases com suas palavras: por que um analista de segurança precisa entender redes.)
 
-Build a strong foundation in networking to support a career in Cybersecurity (SOC / Network Security).
-
-## Tools
-
-- Packet Tracer
-- Wireshark
-
-## Status
-
-In progress 🚀
+## Próximos passos
+- Captura de tráfego no Wireshark
+- Varredura de portas com Nmap
